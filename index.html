@@ -106,14 +106,14 @@
 <section id="lijst" style="background: #FFF8EA; padding: 80px 24px"><div style="max-width: 620px; margin: 0 auto">
 <h2 style="margin: 0 0 12px; font-family: 'Baloo 2', sans-serif; font-weight: 800; font-size: clamp(30px, 3.6vw, 40px); line-height: 1.15; color: #2B2118">Wil je weten wanneer de eerste boeken er zijn?</h2>
 <p style="margin: 0 0 32px; font-size: 18px; line-height: 1.6; color: #2B2118">Laat je e-mailadres achter. Je krijgt bericht als het eerste boek te bestellen is. Geen nieuwsbrief elke week, beloofd.</p>
-<form id="wachtlijst" action="ML_FORM_ACTION" method="post" style="display: flex; flex-direction: column; gap: 28px; background: #FFFFFF; border-radius: 20px; padding: 32px">
+<form id="wachtlijst" action="https://assets.mailerlite.com/jsonp/2840079/forms/205718122526672776/subscribe" method="post" style="display: flex; flex-direction: column; gap: 28px; background: #FFFFFF; border-radius: 20px; padding: 32px">
 <div style="display: flex; flex-direction: column; gap: 8px"><label for="email" style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 19px; color: #2B2118">E-mailadres</label><input id="email" name="fields[email]" type="email" required autocomplete="email" placeholder="jij@voorbeeld.nl" style="width: 100%; box-sizing: border-box; min-height: 52px; padding: 12px 16px; border: 2px solid #C9B79A; border-radius: 12px; background: #FFFFFF; font-family: 'Andika', sans-serif; font-size: 17px; color: #2B2118"></div>
 <div style="display: flex; flex-direction: column; gap: 8px"><label for="naam" style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 19px; color: #2B2118">Je voornaam <span style="font-family: 'Andika', sans-serif; font-weight: 400; font-size: 15px; color: #5E4F42">(mag, hoeft niet)</span></label><input id="naam" name="fields[name]" type="text" autocomplete="given-name" style="width: 100%; box-sizing: border-box; min-height: 52px; padding: 12px 16px; border: 2px solid #C9B79A; border-radius: 12px; background: #FFFFFF; font-family: 'Andika', sans-serif; font-size: 17px; color: #2B2118"></div>
 <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px"><legend style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 19px; color: #2B2118; padding: 0; margin-bottom: 6px">Waar denk je aan?</legend>
-<label style="display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 17px; color: #2B2118"><input type="checkbox" name="fields[interesse][]" value="Een los boek" style="width: 22px; height: 22px; accent-color: #B93C0E; flex: none"><span>Een los boek</span></label>
-<label style="display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 17px; color: #2B2118"><input type="checkbox" name="fields[interesse][]" value="Het abonnement, voor mijn eigen kind" style="width: 22px; height: 22px; accent-color: #B93C0E; flex: none"><span>Het abonnement, voor mijn eigen kind</span></label>
-<label style="display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 17px; color: #2B2118"><input type="checkbox" name="fields[interesse][]" value="Het abonnement, als cadeau" style="width: 22px; height: 22px; accent-color: #B93C0E; flex: none"><span>Het abonnement, als cadeau</span></label>
-<label style="display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 17px; color: #2B2118"><input type="checkbox" name="fields[interesse][]" value="Boeken voor een kinderopvang of school" style="width: 22px; height: 22px; accent-color: #B93C0E; flex: none"><span>Boeken voor een kinderopvang of school</span></label>
+<label style="display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 17px; color: #2B2118"><input type="checkbox" name="interesse" value="Een los boek" style="width: 22px; height: 22px; accent-color: #B93C0E; flex: none"><span>Een los boek</span></label>
+<label style="display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 17px; color: #2B2118"><input type="checkbox" name="interesse" value="Het abonnement, voor mijn eigen kind" style="width: 22px; height: 22px; accent-color: #B93C0E; flex: none"><span>Het abonnement, voor mijn eigen kind</span></label>
+<label style="display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 17px; color: #2B2118"><input type="checkbox" name="interesse" value="Het abonnement, als cadeau" style="width: 22px; height: 22px; accent-color: #B93C0E; flex: none"><span>Het abonnement, als cadeau</span></label>
+<label style="display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 17px; color: #2B2118"><input type="checkbox" name="interesse" value="Boeken voor een kinderopvang of school" style="width: 22px; height: 22px; accent-color: #B93C0E; flex: none"><span>Boeken voor een kinderopvang of school</span></label>
 </fieldset>
 <div style="display: flex; flex-direction: column; gap: 8px"><label for="leeftijd" style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 19px; color: #2B2118">Hoe oud is het kind?</label><select id="leeftijd" name="fields[leeftijd]" style="width: 100%; box-sizing: border-box; min-height: 52px; padding: 12px 16px; border: 2px solid #C9B79A; border-radius: 12px; background: #FFFFFF; font-family: 'Andika', sans-serif; font-size: 17px; color: #2B2118"><option value="">Kies een leeftijd</option><option>Nog onderweg</option><option>0 tot 1 jaar</option><option>1 tot 2 jaar</option><option>2 tot 4 jaar</option><option>4 tot 6 jaar</option><option>6 tot 8 jaar</option><option>8 tot 12 jaar</option></select></div>
 <fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px"><legend style="font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 19px; color: #2B2118; padding: 0; margin-bottom: 6px">Later willen we boeken maken met de naam van jouw kind erin. Zou je dat willen?</legend>
@@ -123,6 +123,7 @@
 </fieldset>
 <label style="display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 17px; color: #2B2118"><input type="hidden" name="fields[taal]" value="nl">
 <input type="checkbox" name="toestemming" required style="width: 22px; height: 22px; accent-color: #B93C0E; flex: none"><span>Ja, stuur mij bericht over Mekkie's World.</span></label>
+<div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
 <button type="submit" style="min-height: 58px; border: 0; border-radius: 999px; background: #B93C0E; color: #FFFFFF; font-family: 'Baloo 2', sans-serif; font-weight: 700; font-size: 21px; cursor: pointer">Zet mij op de lijst</button>
 <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #5E4F42">We gebruiken je gegevens alleen hiervoor. Afmelden kan altijd, met één klik. Lees ook onze <a href="privacy.html">privacyverklaring</a>.</p>
 <p id="status" role="status" style="margin: 0; font-size: 17px; font-weight: 700; color: #234B3B"></p>
@@ -131,16 +132,23 @@
 <span>Mekkie's World</span><span>Prentenboeken over echte momenten</span><a href="mailto:hallo@mekkiesworld.nl" style="color: #FFD98A">hallo@mekkiesworld.nl</a><a href="privacy.html" style="color: #FFD98A">Privacy</a><a href="https://mekkiesworld.com/" style="color: #FFD98A">English</a>
 </div></footer>
 </div>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
 <script>
-// Verstuurt het formulier naar het mailprogramma zonder de pagina te verlaten.
+// Verstuurt het formulier naar MailerLite zonder de pagina te verlaten.
 const f=document.getElementById('wachtlijst'), st=document.getElementById('status');
 f.addEventListener('submit', async e=>{
   e.preventDefault();
-  if(f.action.includes('ML_FORM_ACTION')){st.textContent='De lijst gaat binnenkort open. Probeer het straks nog eens.';return;}
+  const tok=(window.grecaptcha&&grecaptcha.getResponse())||'';
+  if(!tok){st.textContent='Vink eerst ‘Ik ben geen robot’ aan.';return;}
+  const d=new FormData(f);
+  d.set('fields[interesse]', d.getAll('interesse').join(', ')); d.delete('interesse'); d.delete('toestemming');
+  d.set('g-recaptcha-response', tok); d.set('ml-submit','1'); d.set('anticsrf','true');
   const b=f.querySelector('button'); b.disabled=true; st.textContent='Even geduld…';
-  try{ const r=await fetch(f.action,{method:'POST',body:new FormData(f),mode:'no-cors'});
-    f.reset(); st.textContent='Dank je! Kijk in je mail en bevestig je aanmelding.';}
-  catch(err){ st.textContent='Dat lukte niet. Probeer het later nog eens, of mail ons.'; }
+  let ok=false;
+  try{ const r=await fetch(f.action,{method:'POST',body:d}); const j=await r.json().catch(()=>({})); ok=r.ok&&j.success!==false; }
+  catch(err){ try{ await fetch(f.action,{method:'POST',body:d,mode:'no-cors'}); ok=true; }catch(e2){} }
+  if(ok){ f.reset(); grecaptcha.reset(); st.textContent='Dank je! Je staat op de lijst.'; }
+  else { grecaptcha.reset(); st.textContent='Dat lukte niet. Probeer het later nog eens, of mail ons.'; }
   b.disabled=false;
 });
 </script>
